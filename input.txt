@@ -1,0 +1,8 @@
+purno_no a is 10,b,c..
+prodorshon(a)..
+doshomik_no A..
+A is 5.0 combine 10.0 split 2.0..
+prodorshon(A)..
+
+
+
